@@ -10,3 +10,4 @@ https://github.com/gilbitron/carouFredSel 【全螢幕的旋轉木馬,跑馬燈�
 http://kiro.me/projects/textualizer.html 【文字動態】
 http://benalman.com/projects/jquery-hashchange-plugin/ 【hashpush效果】
 http://bxslider.com/ 【跑馬燈效果】
+js/jquery.tinyscrollbar.min.js 【小scrollbar效果】
